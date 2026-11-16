@@ -1,3 +1,5 @@
+This is still in progress.......... (I currently have my exams , I'll work on this soon )
+
 # FluxCore-GPU
 
 A high-performance computing (HPC) project comparing sequential CPU performance against parallelized CUDA implementations for solving the 2D heat diffusion equation.
