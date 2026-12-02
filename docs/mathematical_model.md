@@ -1,4 +1,4 @@
-
+(Notice: This's based on naive bayes mathematical equation, purely driven out of my curiosity towards physics):)
 # Mathematical Model – FluxCore GPU
 
 ## 1. Problem Overview
