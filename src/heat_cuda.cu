@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <fstream>
 #include <cuda_runtime.h>
@@ -7,7 +6,7 @@
 
 #define N 512
 #define STEPS 1000
-#define BLOCK_SIZE 26
+#define BLOCK_SIZE 16
 
 #define CUDA_CHECK(call) do { \
     cudaError_t err = (call); \
