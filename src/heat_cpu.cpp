@@ -1,6 +1,8 @@
 #include <iostream>
+#include <algorithm>
 #include <vector>
 #include <chrono>
+#include <cmath>
 
 // Note : chrono is a c++ library used to measure work with time
 
@@ -34,9 +36,30 @@ int main() {
     auto end = std::chrono::high_resolution_clock::now();
 
     std::chrono::duration<double, std::milli> elapsed = end - start;
-    std::cout << "CPU Execution Time for " << STEPS << " steps: " << elapsed.count() << " ms\n";
+
+    float min_temp = grid[0];
+    float max_temp = grid[0];
+    bool valid = true;
+
+    for (float temperature : grid) {
+        if (!std::isfinite(temperature)) {
+            valid = false;
+            break;
+        }
+
+        min_temp = std::min(min_temp, temperature);
+        max_temp = std::max(max_temp, temperature);
+    }
+
+    std::cout << "CPU Execution Time: " << elapsed.count() << " ms\n";
+    std::cout << "Minimum Temperature: " << min_temp << "\n";
+    std::cout << "Maximum Temperature: " << max_temp << "\n";
+    std::cout << "Numerical Validation: "
+              << (valid ? "PASSED" : "FAILED") << "\n";
+    
     return 0;
 }
+
 
 
 
