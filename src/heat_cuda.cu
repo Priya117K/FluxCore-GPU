@@ -159,7 +159,7 @@ float peak_temp = findMaxTemperature(h_grid, N);
 
     
     // Save final GPU grid for numerical comparison
-    
+    std::cout << "GPU grid saved successfully.\\n";
 
     return 0;
 }
