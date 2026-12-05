@@ -1,5 +1,5 @@
-This is still in progress.......... (I currently have my exams , I'll work on this soon )
-Still have to implement the naive baye's eqn. form (the mathematical model)
+This is still in progress..........
+(Will be completed soon :) )
 
 # FluxCore-GPU
 
