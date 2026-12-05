@@ -1,4 +1,5 @@
 #include <iostream>
+#include <fstream>
 #include <algorithm>
 #include <vector>
 #include <chrono>
@@ -57,5 +58,14 @@ int main() {
     std::cout << "Numerical Validation: "
               << (valid ? "PASSED" : "FAILED") << "\n";
     
+    
+    // Save final CPU grid for numerical comparison
+    std::ofstream output("cpu_output.bin", std::ios::binary);
+    output.write(reinterpret_cast<const char*>(grid.data()),
+                 grid.size() * sizeof(float));
+    output.close();
+    std::cout << "CPU grid saved successfully.\\n";
+
     return 0;
 }
+
